@@ -14,10 +14,12 @@ Program1
 
 code:
 
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/nonrepeat.JPG)
 
 
 output:
 
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/nonrepeatop.JPG)
 
 Program2
 
@@ -25,11 +27,15 @@ Program2
 
 Code:
 
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/contentremove.JPG)
 
 
 Output:
 
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/file%20op.jpeg)
 
+
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/remove%20op.JPG)
 
 Program3:
 
@@ -37,10 +43,11 @@ Program3:
 
 code:
 
-
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/student.JPG)
 
 output:
 
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/studentop.JPG)
 
 Program4:
 
@@ -48,14 +55,26 @@ Program4:
 
 code:
 
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/hs.jpeg)
 
 Output:
+
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/hs%20op.jpeg)
 
 Program5:
 
-5.In this program we took the data of students from two different courses python and webapps and generated the output of list of students who were studying only python
+5.In this program we took the url and parse it using beautifulsoup  and request library package and then we stored the contents of the table in the website to an excel file.
 
 Code:
 
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/bs.JPG)
 
 Output:
+
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/bsop.JPG)
+
+
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/LAB1/Documentation/excel%20op.jpeg)
+
+
+Partner's wiki page link:https://github.com/SASLEENREZA/Python_DeepLearning/wiki
