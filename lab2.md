@@ -15,10 +15,14 @@ accuracy is displayed as below
 
 Program 2:
 When executed, the accuracies of poly and RBF kernels is displayed. Until this part, the accuracy of poly kernel is higher. Then the accuracy after changing the gamma and c values can be viewed. The accuracy of poly kernel is much higher than RBF kernel. So, it can be concluded that poly kernel is better than RBF kernel.
+
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/PYTHON/LAB/LAB2/Documentation/2018-10-10%20(15).png)
  
 
 Program 3:
 The input for this program is given from a text file. Some operations like lemmatization and bigrams is applied and summarized as follows. 
+
+![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/PYTHON/LAB/LAB2/Documentation/2018-10-10%20(14).png)
  
 
 Program 4:
