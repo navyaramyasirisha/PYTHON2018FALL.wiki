@@ -26,3 +26,7 @@ In this icp we used MNIST dataset to achieve image classification and tested the
 
 
 Accuracy of the model after adding convolutional layers = 54.91%
+
+Video Link: https://drive.google.com/file/d/15yw35bisiVWrPyhcDGuR9UjvtI1QdEfC/view?usp=sharing
+
+Source Code: https://github.com/navyaramyasirisha/PYTHON2018FALL/tree/master/DEEP_LEARNING/ICP/ICP5/Source
