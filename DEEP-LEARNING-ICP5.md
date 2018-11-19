@@ -21,3 +21,8 @@ In this icp we used MNIST dataset to achieve image classification and tested the
 3. And we displayed the graphs using tensor board.
 
 ![](https://github.com/navyaramyasirisha/PYTHON2018FALL/blob/master/DEEP_LEARNING/ICP/ICP5/Documentation/dl5-3.png)
+
+
+
+
+Accuracy of the model after adding convolutional layers = 54.91%
